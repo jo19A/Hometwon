@@ -1,0 +1,184 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10px;
+
+
+
+}
+
+#hero {
+    background-image: url("images/london.jpg");
+    background-size: cover;
+    height: 300px;
+    color: aliceblue;
+    /* controls height of image */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* centers vertically */
+    align-items: center;
+    padding: 100 0px 0;
+
+
+
+    /* this will effect the size and shape of the image, use this for the rest dont forget incase you get stuck jo */
+}
+
+
+img {
+    width: 100px;
+}
+
+#City {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 0%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+    /*  Remember to change this Jo so its white leave it aqau for now so you know its still here */
+}    
+    
+
+/* middle section of the website*/
+.sub {
+    color: white;
+    
+
+}
+
+
+
+
+.discription {
+    display: block;
+    background: darkblue;
+    margin: 10px 85px 0;
+    padding: 5px 10px;
+    border-radius: 1px;
+    font-family: Arial;
+    margin-top: 20px;
+    font-weight: 400;
+
+
+
+}
+
+/* SECTION controls the layout of the row */
+.section {
+    display: flex;              /* puts items side by side */
+    justify-content: space-evenly;   /* centers them horizontally */
+    gap: 30px;                 /* space between each activity */
+    margin-bottom: 60px;       /* space below the section */
+    align-items: center;
+    margin: 2px;
+}
+
+
+/* EACH ACTIVITY BOX */
+.activities {
+    width: 150px;              /* makes ALL boxes SAME size */
+    text-align: center;        /* centers the text */
+    color: aliceblue;
+}
+
+
+/* IMAGES inside each activity */
+.activities img {
+    width: 120%;               /* makes ALL images fill SAME width */
+    height: 120px;             /* FORCES SAME HEIGHT */
+    object-fit: cover;         /* crops image nicely instead of stretching */
+    border-radius: 50%;       /* rounded corners */
+    border: 3px solid white;
+    
+}
+
+
+/* TEXT under each image */
+.activities p {
+    border: 1px solid white;   /* box around text */
+    padding: 5px;              /* space inside box */
+    margin-top: 10px;          /* space between image and text */
+    font-size: 12px;           /* keeps text neat */
+}
+
+.middle-section {
+    background: linear-gradient(white, blue, #b22222); /* blue → red */
+    padding: 40px 20px;   /* space inside */
+}
+
+/*BOTTOM PART OF WEBSITE*/
+
+/* CARD (main container) */
+.card {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: linear-gradient(135deg, #0a1f44, #b22222); /* London theme */
+    color: white;
+
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* PROFILE IMAGE */
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;      /*  makes it circular */
+    object-fit: cover;       /* keeps image nicely cropped */
+    border: 4px solid white; /* clean border */
+}
+
+
+/* TEXT AREA */
+.card-text {
+    text-align: left;
+}
+
+
+/* TITLE */
+.card-text h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* DESCRIPTION */
+.card-text p {
+    margin: 8px 0;
+    font-size: 14px;
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+
+/* NAME */
+.card-text h4 {
+    margin-top: 10px;
+    font-weight: bold;
+}
